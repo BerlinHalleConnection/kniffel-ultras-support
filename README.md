@@ -1,6 +1,6 @@
 # Kniffel Ultras – Support
 
-**Kniffel Ultras – für echte Kniffel Heads.**
+**Kniffel Ultras – für echte Kniffel Fans.**
 
 ## Kontakt
 
